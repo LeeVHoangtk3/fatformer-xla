@@ -1,0 +1,115 @@
+variant,variant_desc,group,subset,acc,clean_acc,delta_drop,ap,auc,r_acc,f_acc,elapsed_sec
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,progan,61.60,97.95,-36.35,67.33,66.25,68.00,55.20,44.02
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,stylegan,48.60,80.35,-31.75,47.86,49.64,80.40,16.80,42.41
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,stylegan2,49.80,73.97,-24.17,51.00,53.30,81.20,18.40,44.54
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,biggan,56.80,56.07,+0.73,57.84,60.16,75.60,38.00,45.60
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,cyclegan,53.80,53.14,+0.66,53.89,57.14,63.20,44.40,46.17
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,stargan,51.40,98.00,-46.60,52.36,52.97,78.40,24.40,45.99
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,gaugan,54.20,45.02,+9.18,52.81,56.14,69.60,38.80,46.61
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),GANs,deepfake,49.80,64.74,-14.94,49.82,49.81,99.60,0.00,46.48
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,guided,59.20,58.50,+0.70,94.91,95.24,100.00,18.40,48.49
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,ldm_200,48.80,67.50,-18.70,49.14,50.60,62.80,34.80,50.26
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,ldm_200_cfg,52.20,73.35,-21.15,51.61,52.49,62.80,41.60,49.07
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,ldm_100,49.20,66.75,-17.55,47.94,48.80,62.80,35.60,49.91
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,glide_50_27,38.20,65.65,-27.45,38.78,31.87,62.80,13.60,49.23
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,glide_100_10,37.40,66.00,-28.60,38.01,31.16,62.80,12.00,49.17
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,glide_100_27,36.80,64.85,-28.05,38.60,31.96,62.80,10.80,49.47
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,dalle,48.20,48.80,-0.60,48.68,50.10,62.80,33.60,49.56
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,pndm,62.80,49.60,+13.20,85.26,88.73,96.00,29.60,49.62
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Diffusion,vqdiffusion,62.80,81.90,-19.10,84.91,88.52,96.00,29.60,49.54
+jpeg_q30,Nén JPEG sâu Q=30 (Artifact khối 8x8),Summary,MEAN_OVERALL,51.20,67.34,-16.14,56.15,56.38,74.87,27.53,-
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,progan,70.00,97.95,-27.95,75.24,75.55,62.00,78.00,49.54
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,stylegan,49.00,80.35,-31.35,49.10,52.13,67.60,30.40,49.81
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,stylegan2,50.20,73.97,-23.77,53.47,55.40,68.00,32.40,49.54
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,biggan,58.80,56.07,+2.73,59.47,60.96,60.00,57.60,49.09
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,cyclegan,61.60,53.14,+8.46,62.10,64.64,54.00,69.20,49.48
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,stargan,55.80,98.00,-42.20,57.30,56.01,51.20,60.40,49.58
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,gaugan,57.80,45.02,+12.78,55.77,59.81,59.60,56.00,49.86
+jpeg_q50,Nén JPEG trung bình Q=50,GANs,deepfake,49.60,64.74,-15.14,47.83,48.29,99.20,0.00,49.68
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,guided,67.00,58.50,+8.50,92.26,94.65,98.80,35.20,49.71
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,ldm_200,52.20,67.50,-15.30,53.61,54.83,57.60,46.80,49.65
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,ldm_200_cfg,53.40,73.35,-19.95,56.26,56.37,57.60,49.20,49.78
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,ldm_100,52.20,66.75,-14.55,54.33,55.44,57.60,46.80,49.50
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,glide_50_27,39.00,65.65,-26.65,41.51,37.60,57.60,20.40,49.26
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,glide_100_10,38.40,66.00,-27.60,40.78,37.22,57.60,19.20,49.41
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,glide_100_27,38.80,64.85,-26.05,41.57,38.44,57.60,20.00,49.38
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,dalle,50.20,48.80,+1.40,51.20,54.09,57.60,42.80,49.41
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,pndm,64.80,49.60,+15.20,75.12,75.92,90.80,38.80,49.33
+jpeg_q50,Nén JPEG trung bình Q=50,Diffusion,vqdiffusion,76.00,81.90,-5.90,87.49,89.05,90.80,61.20,49.27
+jpeg_q50,Nén JPEG trung bình Q=50,Summary,MEAN_OVERALL,54.71,67.34,-12.63,58.58,59.24,66.96,42.47,-
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,progan,74.20,97.95,-23.75,81.76,81.33,71.20,77.20,49.35
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,stylegan,55.60,80.35,-24.75,58.38,59.52,74.00,37.20,49.65
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,stylegan2,53.20,73.97,-20.77,56.88,58.30,74.40,32.00,49.76
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,biggan,60.20,56.07,+4.13,61.50,63.16,63.60,56.80,49.71
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,cyclegan,67.80,53.14,+14.66,75.95,75.97,57.20,78.40,49.67
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,stargan,58.00,98.00,-40.00,63.06,61.87,45.60,70.40,49.65
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,gaugan,57.00,45.02,+11.98,59.66,61.08,63.60,50.40,49.73
+jpeg_q70,Nén JPEG nhẹ Q=70,GANs,deepfake,48.80,64.74,-15.94,47.51,47.12,93.20,4.40,49.69
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,guided,65.00,58.50,+6.50,84.92,89.10,96.80,33.20,49.78
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,ldm_200,54.80,67.50,-12.70,54.40,56.07,64.40,45.20,49.60
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,ldm_200_cfg,56.40,73.35,-16.95,55.79,57.56,64.40,48.40,49.54
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,ldm_100,53.60,66.75,-13.15,54.33,55.49,64.40,42.80,49.68
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,glide_50_27,42.60,65.65,-23.05,42.47,39.60,64.40,20.80,49.77
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,glide_100_10,42.80,66.00,-23.20,41.58,38.80,64.40,21.20,49.79
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,glide_100_27,45.00,64.85,-19.85,43.33,41.37,64.40,25.60,49.80
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,dalle,50.00,48.80,+1.20,50.90,52.83,64.40,35.60,49.80
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,pndm,60.80,49.60,+11.20,74.39,77.28,93.60,28.00,49.76
+jpeg_q70,Nén JPEG nhẹ Q=70,Diffusion,vqdiffusion,73.60,81.90,-8.30,86.79,91.19,93.60,53.60,49.58
+jpeg_q70,Nén JPEG nhẹ Q=70,Summary,MEAN_OVERALL,56.63,67.34,-10.71,60.76,61.54,70.98,42.29,-
+blur_s1,Gaussian Blur (sigma=1.0),GANs,progan,76.20,97.95,-21.75,86.61,87.36,86.40,66.00,49.70
+blur_s1,Gaussian Blur (sigma=1.0),GANs,stylegan,69.00,80.35,-11.35,81.00,77.48,94.40,43.60,49.68
+blur_s1,Gaussian Blur (sigma=1.0),GANs,stylegan2,69.40,73.97,-4.57,79.96,79.42,87.60,51.20,49.74
+blur_s1,Gaussian Blur (sigma=1.0),GANs,biggan,64.40,56.07,+8.33,65.40,69.50,82.00,46.80,49.62
+blur_s1,Gaussian Blur (sigma=1.0),GANs,cyclegan,62.00,53.14,+8.86,66.50,68.52,68.40,55.60,49.69
+blur_s1,Gaussian Blur (sigma=1.0),GANs,stargan,77.00,98.00,-21.00,86.10,83.31,80.40,73.60,49.80
+blur_s1,Gaussian Blur (sigma=1.0),GANs,gaugan,47.60,45.02,+2.58,50.59,53.19,75.20,20.00,49.73
+blur_s1,Gaussian Blur (sigma=1.0),GANs,deepfake,57.00,64.74,-7.74,59.04,58.15,82.40,31.60,49.72
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,guided,52.80,58.50,-5.70,55.44,60.81,75.60,30.00,49.61
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,ldm_200,59.20,67.50,-8.30,64.42,63.22,82.40,36.00,49.70
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,ldm_200_cfg,62.00,73.35,-11.35,67.81,66.92,82.40,41.60,49.52
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,ldm_100,59.00,66.75,-7.75,65.40,65.88,82.40,35.60,49.58
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,glide_50_27,47.00,65.65,-18.65,45.30,40.25,82.40,11.60,49.39
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,glide_100_10,45.20,66.00,-20.80,43.22,38.30,82.40,8.00,49.35
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,glide_100_27,47.20,64.85,-17.65,44.26,40.12,82.40,12.00,49.47
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,dalle,59.80,48.80,+11.00,66.76,68.46,82.40,37.20,49.67
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,pndm,53.60,49.60,+4.00,74.53,79.50,97.20,10.00,49.87
+blur_s1,Gaussian Blur (sigma=1.0),Diffusion,vqdiffusion,55.80,81.90,-26.10,67.73,64.36,97.20,14.40,49.87
+blur_s1,Gaussian Blur (sigma=1.0),Summary,MEAN_OVERALL,59.12,67.34,-8.22,65.00,64.71,83.53,34.71,-
+blur_s2,Gaussian Blur (sigma=2.0),GANs,progan,66.20,97.95,-31.75,76.75,77.22,89.20,43.20,49.55
+blur_s2,Gaussian Blur (sigma=2.0),GANs,stylegan,59.80,80.35,-20.55,73.57,71.43,96.40,23.20,49.53
+blur_s2,Gaussian Blur (sigma=2.0),GANs,stylegan2,53.80,73.97,-20.17,63.32,67.04,91.60,16.00,49.41
+blur_s2,Gaussian Blur (sigma=2.0),GANs,biggan,52.40,56.07,-3.67,54.70,57.87,90.40,14.40,49.53
+blur_s2,Gaussian Blur (sigma=2.0),GANs,cyclegan,54.20,53.14,+1.06,57.96,59.88,81.20,27.20,49.37
+blur_s2,Gaussian Blur (sigma=2.0),GANs,stargan,64.00,98.00,-34.00,70.96,70.05,85.60,42.40,49.61
+blur_s2,Gaussian Blur (sigma=2.0),GANs,gaugan,46.80,45.02,+1.78,46.48,47.25,87.20,6.40,49.72
+blur_s2,Gaussian Blur (sigma=2.0),GANs,deepfake,53.60,64.74,-11.14,56.03,56.19,75.60,31.60,49.68
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,guided,50.40,58.50,-8.10,53.98,58.86,90.40,10.40,49.21
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,ldm_200,51.80,67.50,-15.70,55.89,53.63,80.40,23.20,49.27
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,ldm_200_cfg,52.20,73.35,-21.15,57.22,55.04,80.40,24.00,49.67
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,ldm_100,53.40,66.75,-13.35,55.93,54.92,80.40,26.40,49.58
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,glide_50_27,45.00,65.65,-20.65,42.53,39.13,80.40,9.60,49.60
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,glide_100_10,43.80,66.00,-22.20,42.84,40.22,80.40,7.20,49.46
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,glide_100_27,46.80,64.85,-18.05,44.06,41.64,80.40,13.20,49.74
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,dalle,52.40,48.80,+3.60,57.47,57.64,80.40,24.40,49.50
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,pndm,52.80,49.60,+3.20,75.03,82.34,98.00,7.60,49.15
+blur_s2,Gaussian Blur (sigma=2.0),Diffusion,vqdiffusion,53.00,81.90,-28.90,65.24,66.65,98.00,8.00,49.42
+blur_s2,Gaussian Blur (sigma=2.0),Summary,MEAN_OVERALL,52.91,67.34,-14.43,58.33,58.72,85.91,19.91,-
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,progan,75.20,97.95,-22.75,86.00,86.86,89.20,61.20,49.18
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,stylegan,63.40,80.35,-16.95,77.71,75.57,96.40,30.40,49.52
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,stylegan2,64.40,73.97,-9.57,75.97,76.89,90.00,38.80,49.82
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,biggan,61.80,56.07,+5.73,66.15,68.97,86.40,37.20,49.87
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,cyclegan,59.00,53.14,+5.86,65.71,66.52,75.60,42.40,49.86
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,stargan,72.80,98.00,-25.20,84.40,81.62,78.40,67.20,49.40
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,gaugan,50.80,45.02,+5.78,50.75,54.09,83.60,18.00,49.30
+down_up,Down-Up Bicubic (224 -> 112 -> 224),GANs,deepfake,54.40,64.74,-10.34,56.78,57.59,82.80,26.00,49.04
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,guided,56.20,58.50,-2.30,62.23,64.98,88.80,23.60,49.59
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,ldm_200,58.00,67.50,-9.50,61.07,60.24,86.00,30.00,49.75
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,ldm_200_cfg,59.00,73.35,-14.35,64.57,65.09,86.00,32.00,49.58
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,ldm_100,59.20,66.75,-7.55,63.25,65.70,86.00,32.40,49.59
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,glide_50_27,47.80,65.65,-17.85,46.42,42.60,86.00,9.60,49.52
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,glide_100_10,47.40,66.00,-18.60,45.12,42.18,86.00,8.80,49.32
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,glide_100_27,48.80,64.85,-16.05,45.82,43.41,86.00,11.60,49.48
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,dalle,58.60,48.80,+9.80,65.23,67.00,86.00,31.20,49.55
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,pndm,52.80,49.60,+3.20,72.71,78.33,97.20,8.40,49.71
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Diffusion,vqdiffusion,56.00,81.90,-25.90,67.71,64.98,97.20,14.80,49.74
+down_up,Down-Up Bicubic (224 -> 112 -> 224),Summary,MEAN_OVERALL,58.09,67.34,-9.25,64.31,64.59,87.09,29.09,-
